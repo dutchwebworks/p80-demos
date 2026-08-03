@@ -198,16 +198,18 @@ const permalink = `${Astro.site.href}15-css-at-scope/`;
 
     /* Scope the styles to .card but not .other-component */
     @scope (.card) to (.other-component) {
-        --padding: 20px;
+        :scope {
+            --padding: 20px;
 
-        display: grid;
-        grid-row: 1 / -1;
-        grid-template-rows: subgrid;
-        padding-block-end: var(--padding);
-        background-color: #63200d;
-        overflow: hidden;
-        border-radius: var(--border-radius) var(--border-radius) 40px 40px;
-        padding-block-end: 40px;
+            display: grid;
+            grid-row: 1 / -1;
+            grid-template-rows: subgrid;
+            padding-block-end: var(--padding);
+            background-color: #63200d;
+            overflow: hidden;
+            border-radius: var(--border-radius) var(--border-radius) 40px 40px;
+            padding-block-end: 40px;
+        }
 
         h2,
         p {
