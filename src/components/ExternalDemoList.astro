@@ -1,10 +1,11 @@
 ---
-import list from "../content/lists/ExternalDemos.json";
+import { getCollection } from "astro:content";
+const externalDemos = await getCollection("externalDemos");
 ---
 
 <ul>
     {
-        list.map(({ label, url, presentation }) => (
+        externalDemos.map(({ data: { label, url, presentation } }) => (
             <li>
                 <a href={url} target="_blank">
                     {label}

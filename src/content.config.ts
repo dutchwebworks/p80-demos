@@ -8,6 +8,7 @@ export const collections = {
         schema: z.object({
             label: z.string(),
             url: z.string(),
+            presentation: z.string().optional(),
         }),
     }),
     pages: defineCollection({
