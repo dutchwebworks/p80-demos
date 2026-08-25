@@ -7,7 +7,7 @@ import "../../styles/06-css-view-transition.css";
 
 const title = "CSS View Transition » About";
 const description = "CSS View Transition";
-const permalink = `${Astro.site.href}06-css-view-transition/about/`;
+const permalink = new URL("06-css-view-transition/about", Astro.site ?? Astro.url).href;
 ---
 
 <Layout title={title} description={description} permalink={permalink} showBackButton={true}>

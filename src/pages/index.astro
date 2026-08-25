@@ -5,7 +5,7 @@ import PagesList from "../components/PagesList.astro";
 
 const title = "Poort80 - Demos";
 const description = "Multiple Poort80 Demos";
-const permalink = `${Astro.site.href}`;
+const permalink = new URL("", Astro.site ?? Astro.url).href;
 ---
 
 <Layout title={title} description={description} permalink={permalink}>

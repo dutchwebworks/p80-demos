@@ -3,7 +3,7 @@ import Layout from "../layouts/Layout.astro";
 
 const title = "SVG Icon Coloring";
 const description = "Coloring SVG icons using CSS and currentColor";
-const permalink = `${Astro.site.href}13-svg-icon-coloring/`;
+const permalink = new URL("13-svg-icon-coloring", Astro.site ?? Astro.url).href;
 ---
 
 <Layout title={title} description={description} permalink={permalink} showBackButton={true}>

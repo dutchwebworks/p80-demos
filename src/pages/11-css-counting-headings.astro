@@ -4,7 +4,7 @@ import Layout from "../layouts/Layout.astro";
 
 const title = "CSS counting heading";
 const description = "Adding a number in front of headings";
-const permalink = `${Astro.site.href}09-css-counting-headings/`;
+const permalink = new URL("09-css-counting-headings", Astro.site ?? Astro.url).href;
 ---
 
 <Layout title={title} description={description} permalink={permalink} showBackButton={true}>

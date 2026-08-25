@@ -3,7 +3,7 @@ import Layout from "../layouts/Layout.astro";
 
 const title = "HTTP 404 Not found";
 const description = "Multiple Poort80 Demos";
-const permalink = `${Astro.site.href}`;
+const permalink = new URL("", Astro.site ?? Astro.url).href;
 ---
 
 <Layout title={title} description={description} permalink={permalink} showBackButton={true}>

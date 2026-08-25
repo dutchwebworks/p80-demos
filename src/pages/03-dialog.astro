@@ -3,7 +3,7 @@ import Layout from "../layouts/Layout.astro";
 
 const title = "HTML dialog element";
 const description = "CSS dialog demo for Poort80";
-const permalink = `${Astro.site.href}03-dialog/`;
+const permalink = new URL("03-dialog", Astro.site ?? Astro.url).href;
 ---
 
 <Layout title={title} description={description} permalink={permalink} showBackButton={true}>
