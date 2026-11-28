@@ -1,2 +1,4 @@
 allowBuilds:
     esbuild: true
+minimumReleaseAgeExclude:
+  - autoprefixer@10.7.1
