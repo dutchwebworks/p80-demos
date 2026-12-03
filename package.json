@@ -12,7 +12,7 @@
     },
     "dependencies": {
         "@astrojs/tailwind": "^6.0.2",
-        "astro": "^7.4.13"
+        "astro": "7.4.14"
     },
     "devDependencies": {
         "@tailwindcss/postcss": "^4.3.5",
